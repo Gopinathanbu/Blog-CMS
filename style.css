@@ -1,0 +1,11 @@
+/* Simple responsive styling */
+body { font-family: Arial, sans-serif; margin:0; padding:0; color:#222; background:#f7f7f7; }
+.container { width:90%; max-width:900px; margin:0 auto; padding:20px; }
+.site-header { background:#0d6efd; color:#fff; padding:12px 0; }
+.site-header a { color:#fff; text-decoration:none; }
+.site-footer { background:#222; color:#fff; padding:12px 0; margin-top:30px; text-align:center; }
+.posts { display:grid; grid-template-columns:1fr; gap:16px; }
+.post { background:#fff; padding:15px; border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,0.05); }
+.admin-table { width:100%; border-collapse:collapse; background:#fff; }
+.admin-table th, .admin-table td { padding:8px 10px; border-bottom:1px solid #eee; }
+.error { color:red; }
